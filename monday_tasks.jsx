@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from "react";
-
+//
 // ─── BOARD CONFIG ─────────────────────────────────────────────────────────────
 const BOARD_ID = "5095057664";
 const MCP_SERVER = { type: "url", url: "https://mcp.monday.com/mcp", name: "monday" };
